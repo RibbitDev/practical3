@@ -40,12 +40,7 @@ def run_engine():
                 print("... no tables loaded ...")
             else:
                 print(table_name)
-                columns_indexed = db.get_columns_indexed()
-                if columns_indexed:
-                    print("Columns indexed", ','.join(columns_indexed))
-                else:
-                    print("... no index ...")
-
+            
         elif command.startswith("copy "):
             # e.g., copy my_table from 'file_name.csv'
             words = command.split() # breaks down command into words
